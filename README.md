@@ -4,8 +4,9 @@
 Es una potente herramienta de auditoría de redes y pruebas de penetración diseñada exclusivamente para dispositivos Android. Con una interfaz limpia, oscura y optimizada, permite a desarrolladores y entusiastas de la ciberseguridad realizar análisis avanzados directamente desde la palma de su mano.
 
 <a href="https://github.com/Jaypsmall/HexRootScan/releases/download/v1.0.1/HexRootScan_v1.0.3.apk">
- <img src="https://img.shields.io/badge/DOWNLOAD_HEXROOTSCAN_v1.0.3_APK-181717?style=flat&logo=android&logoColor=green" alt="Download Release">
-</a>
+    <img src="https://img.shields.io/badge/📥DOWNLOAD_HEXROOTSCAN_v1.0.3_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
+
 
 ---
 
